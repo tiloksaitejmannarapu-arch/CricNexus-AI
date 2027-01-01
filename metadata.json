@@ -1,0 +1,6 @@
+{
+  "name": "IPL Insights Pro",
+  "description": "Historical IPL ball-by-ball analytics platform covering completed seasons from 2008 to 2026 with validated match data, provenance tracking, predictive modeling, and AI cricket analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
